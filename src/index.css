@@ -13,11 +13,17 @@
 	scrollbar-color: rgba(99, 102, 241, 0.3) rgba(12, 5, 53, 0.356);
 }
 
-html,
+
 body {
-	overflow-x: hidden;
-	background: #030014;
-	scroll-behavior: smooth !important;
+    overflow-x: hidden;
+    background: #fff; /* Default to light mode */
+    scroll-behavior: smooth !important;
+}
+
+/* Dark mode styles */
+.dark html,
+.dark body {
+    background: #030014;
 }
 
 @keyframes blob {
@@ -187,4 +193,4 @@ body {
 	-ms-user-select: none;
 	user-select: none;
 	cursor: default;
-  } 
+  }

@@ -15,24 +15,15 @@
 
 html,
 body {
-	overflow-x: hidden;
-	background: #030014;
-	scroll-behavior: smooth !important;
+    overflow-x: hidden;
+    background: #fff; /* Default to light mode */
+    scroll-behavior: smooth !important;
 }
 
-:root {
-  --background: #ffffff;
-  --text: #222222;
-}
-
-[data-theme="dark"] {
-  --background: #222222;
-  --text: #ffffff;
-}
-
-body {
-  background: var(--background);
-  color: var(--text);
+/* Dark mode styles */
+.dark html,
+.dark body {
+    background: #030014;
 }
 
 @keyframes blob {
@@ -123,14 +114,17 @@ body {
  }
 
   
-/*   @media (prefers-color-scheme: dark) {
+   @media (prefers-color-scheme: dark) {
 	::-webkit-scrollbar-track {
 	  background: rgba(3, 0, 20, 0.6);
 	}
-  } */
+  } 
 
+.animated-bg {
+  pointer-events: none;
+  z-index: 0;
+}
 
-/* 
   .container {
 	width: 100%;
 	height: 100%;
@@ -199,4 +193,4 @@ body {
 	-ms-user-select: none;
 	user-select: none;
 	cursor: default;
-  } */
+  }
